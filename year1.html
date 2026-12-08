@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Olivia Gibbs Portfolio</title>
+    <!-- Using Bootstrap 5 framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <style>
+        .banner-img {
+            height: 350px;
+            object-fit: cover;
+        }
+        @media (max-width: 576px) {
+            .banner-img {
+                height: 200px;
+            }
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery used to load the navbar -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>  
+<div id="nav-placeholder"></div>
+
+
+<!-- Projects Section-->
+ <main id="main-content">
+    <h1 class="text-center mt-5">Projects</h1>
+    <!-- Year Switcher Dropdown -->
+    <div class="text-center mt-3">
+        <div class="dropdown">
+            <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Year 1 (Freshman)
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="projects.html">← Back to Projects Welcome</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item active" aria-current="page" href="year1.html">Year 1 (Freshman)</a></li>
+                <li><a class="dropdown-item" href="year2.html">Year 2 (Sophomore)</a></li>
+                <li><a class="dropdown-item" href="year3.html">Year 3 (Junior)</a></li>
+                <li><a class="dropdown-item" href="year4.html">Year 4 (Senior)</a></li>
+            </ul>
+        </div>
+    </div>
+ <h2 class="text-center mt-5">
+     <button class="btn btn-link text-decoration-none fs-2 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#projectOneCollapse" aria-expanded="false" aria-controls="projectOneCollapse">
+           Project One: First website
+        </button>
+    </h2>  
+ <div class="container">
+      <div class="collapse" id="projectOneCollapse">
+            <div class="card">
+    
+        <div class="card-body text-center"> 
+            <p class="card-text"> This was my first project, a simple website about Formula One. I made this website while learning HTML and CSS for the first time. </p>
+
+            <!-- This is the buttons for the project links -->
+             <div class="text-center mt-3">
+             <a href="https://olivia-gibbs.github.io/web-version-control-starter-project/" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Website<span class="visually-hidden">: Formula One site (opens in a new tab)</span></a>
+                <a href="https://github.com/Olivia-Gibbs/web-version-control-starter-project" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Repository <span class="visually-hidden">: Formula One site on GitHub (opens in a new tab)</span></a>
+                  <img src="images/redbullcar.jpg" class="img-fluid w-50 d-block mx-auto rounded" alt="Red Bull Formula Car on a track with a grass in the background and dirt being kicked up">
+                 </div>
+        </div>
+    </div>
+ </div>
+</div>
+
+ <h2 class="text-center mt-5">
+     <button class="btn btn-link text-decoration-none fs-2 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#projectTwoCollapse" aria-expanded="false" aria-controls="projectTwoCollapse">
+    Project Two: Technical documentation/Presentations
+    </button>
+    </h2>
+ <div class="container">
+    <div class="collapse" id="projectTwoCollapse">
+    <div class="card">
+        <div class="card-body text-center"> 
+            <p class="card-text"> This section houses all of my Tech Docs, explanations and presentations.</p>
+
+            <!-- This is the buttons for the project links -->
+             <div class="text-center mt-3">
+             <a href="https://1drv.ms/w/c/bffd7d24e21b46c7/IQAiaMFy2n4DSbAwfkGBz_XOAVxUuDNOvGpw03AQCnOvAfc?e=2BhXQZ" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Python Tech Doc<span class="visually-hidden"> (Word document on OneDrive, opens in a new tab)</span></a>
+              <a href="https://1drv.ms/w/c/bffd7d24e21b46c7/IQAubtChgWlFQZ60tYOzW3X1AUexgIHv8qo8KuZIZIMDPsc?e=4nRLT9/" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Java Script Tech Doc<span class="visually-hidden"> (Word document on OneDrive, opens in a new tab)</span></a>
+               <a href="https://1drv.ms/b/c/bffd7d24e21b46c7/IQDxwi2X7dnVSp0jYUYoJlyvAYb6bA7qfiddmi1Az-xv3ug?e=oebvEm" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Lab Explanation<span class="visually-hidden"> (PDF document on OneDrive, opens in a new tab)</span></a>
+               <a href="https://1drv.ms/p/c/bffd7d24e21b46c7/IQDwsTP6avcGRorvY4K8HzUdAY5RYWP2YFrq9BZX3v3W44g?e=UzTNQn" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Presentation<span class="visually-hidden"> (Power Point on OneDrive, opens in a new tab)</span></a>
+                  <img src="images/techdoc.png" class="img-fluid w-50 d-block mx-auto rounded" alt="Cartoon image of a white keyboard and mouse with white pieces of lined paper behind with circle and purple background">
+                 </div>
+        </div>
+    </div>
+ </div>
+</div>
+
+ <h2 class="text-center mt-5">
+     <button class="btn btn-link text-decoration-none fs-2 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#projectThreeCollapse" aria-expanded="false" aria-controls="projectThreeCollapse">
+    Project Three: Cybersecurity Impact Project 
+    </button>
+    </h2>
+ <div class="container">
+    <div class="collapse" id="projectThreeCollapse">
+    <div class="card">
+        <div class="card-body text-center"> 
+            <p class="card-text"> This project was done during my first semester at MSU Denver. The main goal of this project was to inform an audience about a Cybersecurity issue. My audience was Formula One fans and I did two versions. One for online viewing and one to print.</p>
+
+            <!-- This is the buttons for the project links -->
+             <div class="text-center mt-3">
+             <a href="https://1drv.ms/b/c/bffd7d24e21b46c7/IQBDi9PjN9x9Tar_voMaCvQuAeABlSS8eza8aqsLnk0CedM?e=uvc4yd" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Online Versionc<span class="visually-hidden"> (PDF document on OneDrive, opens in a new tab)</span></a>
+              <a href="https://1drv.ms/b/c/bffd7d24e21b46c7/IQDBoIC-0KgETpkT1UDPlgWwAQ6In6J9YHa1kbVOHqkdMv0?e=Mx5y14" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">Print Version<span class="visually-hidden"> (PDF document on OneDrive, opens in a new tab)</span></a>
+                  <img src="images/f1logo.png" class="img-fluid w-50 d-block mx-auto rounded" alt="A red F and 1 with a black background">
+                 </div>
+</div>
+</div>
+ </div>
+</div>
+ </main>
+
+
+
+
+                  <script>
+        $(function () {
+            $("#nav-placeholder").load("navbar.html");
+        });
+    </script>
+</body>
+</html>
